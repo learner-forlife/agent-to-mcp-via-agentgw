@@ -266,3 +266,17 @@ These commands remove resources and were **not run** during this build.
    gcloud storage rm -r gs://${PROJECT_ID}-agent-staging
    ```
    Entries added through the console may have different IDs. List them with `gcloud agent-registry services list --location=$REGION`.
+
+
+# Relevant Snapshots
+
+## Agent registry
+<img width="745" height="170" alt="image" src="https://github.com/user-attachments/assets/ba0e0cd2-bad8-4d19-b80c-601b11945465" />
+
+Following APIs were added to Endpoint by the name Core-Google-APIs
+<img width="575" height="398" alt="image" src="https://github.com/user-attachments/assets/6aeed32b-1659-4f80-87ff-37e09e85f7ce" />
+
+<img width="748" height="172" alt="image" src="https://github.com/user-attachments/assets/2cfbfa29-5172-401e-8723-f8ae0b54a408" />
+
+
+
