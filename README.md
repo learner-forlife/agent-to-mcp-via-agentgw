@@ -278,5 +278,9 @@ Following APIs were added to Endpoint by the name Core-Google-APIs
 
 <img width="748" height="172" alt="image" src="https://github.com/user-attachments/assets/2cfbfa29-5172-401e-8723-f8ae0b54a408" />
 
+## Agent Access Policy
+<img width="607" height="242" alt="image" src="https://github.com/user-attachments/assets/110e57af-6205-4637-86a5-ee3114e58a85" />
+
+
 
 
